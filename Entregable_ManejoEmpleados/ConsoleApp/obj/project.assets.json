@@ -2815,23 +2815,23 @@
     ]
   },
   "packageFolders": {
-    "C:\\Users\\Fran\\.nuget\\packages\\": {},
+    "C:\\Users\\Laboratorio_02\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Fran\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\ConsoleApp.csproj",
+      "projectUniqueName": "C:\\Users\\Laboratorio_02\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\ConsoleApp.csproj",
       "projectName": "ConsoleApp",
-      "projectPath": "C:\\Users\\Fran\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\ConsoleApp.csproj",
-      "packagesPath": "C:\\Users\\Fran\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Fran\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\obj\\",
+      "projectPath": "C:\\Users\\Laboratorio_02\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\ConsoleApp.csproj",
+      "packagesPath": "C:\\Users\\Laboratorio_02\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\Laboratorio_02\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\ConsoleApp\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\Fran\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\Laboratorio_02\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -2846,8 +2846,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\Fran\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados.csproj": {
-              "projectPath": "C:\\Users\\Fran\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados.csproj"
+            "C:\\Users\\Laboratorio_02\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados.csproj": {
+              "projectPath": "C:\\Users\\Laboratorio_02\\Documents\\GitHub\\Entregable_Programacion_DB\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados\\Entregable_ManejoEmpleados.csproj"
             }
           }
         }
@@ -2883,7 +2883,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.304/PortableRuntimeIdentifierGraph.json"
       }
     }
   }

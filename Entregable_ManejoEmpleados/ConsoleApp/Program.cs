@@ -5,7 +5,6 @@ using Entregable_ManejoEmpleados.Repository;
 
 bool salir = false;
 
-
 while (salir == false)
 {
     MostrarMenu();
@@ -33,7 +32,13 @@ while (salir == false)
                 {
                     Console.WriteLine("Ingrese el salario: ");
                     double salario = double.Parse(Console.ReadLine());
-                    Empleado nuevoEmpleado = new Empleado(nombre, email, Departamento.ID, salario);
+                    Empleado nuevoEmpleado = new Empleado
+                    {
+                        Nombre = nombre,
+                        Email = email,
+                        IdDepartamento = Departamento.ID,
+                        Salario = salario,
+                    };
                 }
             }
             else
@@ -48,10 +53,37 @@ while (salir == false)
         case 3:
             EmpleadoRepository.EliminarEmpleado();
             break;
+        case 4:
+            Console.WriteLine("Ingrese el nombre del departamento: ");
+            nombre = Console.ReadLine();
+            var existeDepartamento = DepartamentoRepository.BuscarDepartamento(nombre);
+
+            if (existeDepartamento != null)
+            {
+                Console.WriteLine("Ya existe un departamento con ese nombre.");
+            }
+            else
+            {
+                Console.WriteLine("Ingrese la descripcion: ");
+                string descripcion = Console.ReadLine();
+                Departamento nuevoDepartamento = new Departamento
+                {
+                    Nombre = nombre,
+                    Descripcion = descripcion
+                };
+                DepartamentoRepository.GuardarDepartamento(nuevoDepartamento);
+            }
+
+            break;
         case 5:
             EmpleadoRepository.MostrarEstadisticas();
             break;
-
+        case 6:
+            salir = true;
+            break;
+        default:
+            Console.WriteLine("Ingrese un número correcto");
+            break;
     }
 }
 void MostrarMenu()

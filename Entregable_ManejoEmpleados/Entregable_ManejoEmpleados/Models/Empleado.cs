@@ -13,13 +13,5 @@ namespace Entregable_ManejoEmpleados.Models
         public string Email { get; set; }
         public int IdDepartamento {  get; set; }
         public double Salario {  get; set; }
-
-        public Empleado(string nombre, string email, int departamento, double salario)
-        {
-            this.Nombre = nombre;
-            this.Email = email;
-            this.IdDepartamento = departamento;
-            this.Salario = salario;
-        }
     }
 }

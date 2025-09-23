@@ -16,7 +16,7 @@ namespace Entregable_ManejoEmpleados.Data_1
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
             optionsBuilder.UseSqlServer(
-                "Server=.;Database=EntregableEmpleados;Trusted_Connection=True;TrustServerCertificate=True;"
+                "Server=DESKTOP-2I99DAU;Database=EntregableEmpleados;Trusted_Connection=True;TrustServerCertificate=True;"
             );
         }
     }
