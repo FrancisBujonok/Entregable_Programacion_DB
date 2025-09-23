@@ -39,6 +39,7 @@ while (salir == false)
                         IdDepartamento = Departamento.ID,
                         Salario = salario,
                     };
+                    EmpleadoRepository.GuardarEmpleado(nuevoEmpleado);
                 }
             }
             else
@@ -46,7 +47,6 @@ while (salir == false)
                 Console.WriteLine("El email ya se encuentra registrado.");
             }
             break;
-
         case 2:
             EmpleadoRepository.ActualizarSalario();
             break;
@@ -79,6 +79,7 @@ while (salir == false)
             EmpleadoRepository.MostrarEstadisticas();
             break;
         case 6:
+            Console.WriteLine("¡Adiós!");
             salir = true;
             break;
         default:
